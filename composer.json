@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezlightbox",
     "description": "eZ Publish Legacy feature addition. Adds support for lightboxes with your website via a stable extension",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0-or-later",
     "authors": [
         {
@@ -11,7 +11,7 @@
     ],
     "minimum-stability": "dev",
     "require": {
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "suggest": {
         "se7enxweb/ezwt": "~6.0.0",
@@ -19,6 +19,7 @@
         "se7enxweb/ezgmaplocation": "~6.0.0"
     },
     "extra": {
+        "exponential-extension-name": "ezlightbox",
         "ezpublish-legacy-extension-name": "ezlightbox"
     }
 }

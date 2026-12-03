@@ -28,7 +28,8 @@ class ezlightboxInfo
     static function info()
     {
         return array( 'Name'      => "eZ Publish lightbox",
-                      'Version'   => "1.0.2",
+                      'Version'   => "1.0.3",
+                      'Official status'   => "Approved",
                       'Copyright' => "Copyright (C) 1999-2013 eZ Systems AS",
                       'License'   => "GNU General Public License v2.0"
                     );

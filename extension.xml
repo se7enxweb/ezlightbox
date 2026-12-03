@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ Publish Lightbox LS</name>
-        <version>1.0.2</version>
+        <version>1.0.3</version>
+        <status>approved</status>
         <copyright>Copyright (C) 1999-2013 eZ Systems AS</copyright>
         <license>//EZP_LICENSE//</license>
         <info_url>http://projects.ez.no/ezlightbox</info_url>

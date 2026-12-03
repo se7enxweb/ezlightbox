@@ -19,6 +19,7 @@
         "se7enxweb/ezgmaplocation": "~6.0.0"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "ezlightbox",
         "ezpublish-legacy-extension-name": "ezlightbox"
     }
